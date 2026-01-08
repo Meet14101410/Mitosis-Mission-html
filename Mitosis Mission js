@@ -1,0 +1,8 @@
+const stages = ["Prophase","Metaphase","Anaphase","Telophase","Cytokinesis"];
+let i = 0;
+
+function next(){
+  const s = document.getElementById("stage");
+  s.innerText = stages[i] || "Mission Complete!";
+  if(i < stages.length) i++;
+}
