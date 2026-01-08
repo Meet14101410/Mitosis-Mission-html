@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mitosis Mission</title>
+  <style>
+    body{font-family:Arial;text-align:center;background:#eef}
+    .card{background:white;padding:20px;margin:40px auto;width:300px;
+      border-radius:12px;box-shadow:0 0 10px #999}
+    button{padding:10px 20px;border:none;border-radius:8px;cursor:pointer}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>🔬 Mitosis Mission</h2>
+    <p>Click to learn each stage of mitosis!</p>
+    <p id="stage">Start</p>
+    <button onclick="next()">Next Stage</button>
+  </div>
+
+  <script>
+    const stages=["Prophase","Metaphase","Anaphase","Telophase","Cytokinesis"];
+    let i=0;
+    function next(){
+      document.getElementById("stage").innerText=stages[i]||"Mission Complete!";
+      if(i<stages.length)i++;
+    }
+  </script>
+</body>
+</html>
