@@ -1,0 +1,27 @@
+body{
+  font-family:Arial, sans-serif;
+  background:#eef;
+  text-align:center;
+}
+
+.card{
+  background:#fff;
+  width:300px;
+  margin:60px auto;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 0 12px #aaa;
+}
+
+button{
+  padding:10px 20px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  background:#6a8cff;
+  color:#fff;
+}
+
+button:hover{
+  opacity:0.8;
+}
